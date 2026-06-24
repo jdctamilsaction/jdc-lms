@@ -1,0 +1,43 @@
+{
+  "name": "jdc-tamil-portal",
+  "version": "2.0.0",
+  "description": "Jeddah Dawah Center - Tamil Section Student Portal",
+  "private": true,
+  "author": "JDC Tamil Section",
+  "license": "MIT",
+  "keywords": [
+    "PWA",
+    "education",
+    "portal",
+    "student-management",
+    "tamil",
+    "jeddah-dawah-center",
+    "offline-first",
+    "supabase"
+  ],
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "serve": "npx serve . -l 3000",
+    "serve:prod": "npx serve . -l 3000 --no-clipboard",
+    "build": "echo 'Static site - no build step required. Files are served as-is.'",
+    "preview": "npx serve . -l 3000",
+    "lint": "echo 'No linting configured for static HTML/CSS/JS'",
+    "deploy:vercel": "vercel --prod",
+    "deploy:gh-pages": "gh-pages -d ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "optionalDependencies": {
+    "vercel": "^32.0.0",
+    "gh-pages": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
